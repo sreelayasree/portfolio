@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Mathew | Portfolio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .cv-container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        header {
+            background: #3d3e42;
+            color: #fff;
+            padding: 60px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid #fff;
+        }
+
+        .profile-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+
+        }
+
+        .header-text h1 {
+            font-size: 3rem;
+            font-weight: 400;
+        }
+
+        .header-text p {
+            font-size: 1.4rem;
+            font-weight: 300;
+        }
+
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        aside {
+            flex: 1;
+            min-width: 300px;
+            background: #ede6de;
+            padding: 50px 35px;
+        }
+
+        main {
+            flex: 2;
+            min-width: 350px;
+            padding: 50px 40px;
+        }
+
+        .sidebar-section,
+        .main-section {
+            margin-bottom: 40px;
+        }
+
+        .sidebar-section h2,
+        .main-section h2 {
+            font-size: 1.3rem;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .contact-item i {
+            width: 20px;
+            color: #3d3e42;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            margin-bottom: 10px;
+        }
+
+        .experience-item {
+            margin-bottom: 30px;
+        }
+
+        .job-title {
+            display: block;
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+
+        .job-date {
+            display: block;
+            color: #777;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+
+        .experience-item ul {
+            padding-left: 20px;
+        }
+
+        .experience-item li {
+            margin-bottom: 8px;
+        }
+
+        .achievement-list {
+            padding-left: 20px;
+        }
+
+        .achievement-list li {
+            margin-bottom: 10px;
+        }
+
+        @media(max-width:768px) {
+
+            header {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 20px;
+            }
+
+            .content {
+                flex-direction: column;
+            }
+
+            aside,
+            main {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cv-container">
+
+        <header>
+
+            <div class="profile-img">
+                <img src="1000320418.jpg" alt="Profile">
+            </div>
+
+            <div class="header-text">
+                <h1>Sreelaya KM</h1>
+                <p>B.Tech Computer Science Student</p>
+            </div>
+
+        </header>
+
+        <div class="content">
+
+            <aside>
+
+                <div class="sidebar-section">
+                    <h2>Contact Details</h2>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>sreelayasree373@gmail.com</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 9778728953</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Balussery, Kozhikode</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <span>linkedin.com/in/johnmathew</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <span>github.com/johnmathew</span>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h2>Education</h2>
+
+                    <div class="education-item">
+                        <p><strong>B.Tech Computer Science & Engineering</strong></p>
+                        <p>KMCT Women's Engineering College</p>
+                        <p>2023 - Present</p>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h2>Skills</h2>
+
+                    <ul class="skill-list">
+                        <li>Python</li>
+                        <li>Django</li>
+                        <li>Django REST Framework</li>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>React.js</li>
+                        <li>Bootstrap</li>
+                        <li>MySQL</li>
+                        <li>Git & GitHub</li>
+                    </ul>
+                </div>
+
+            </aside>
+
+            <main>
+
+                <div class="main-section">
+                    <h2>Profile Summary</h2>
+
+                    <p>
+                        Motivated B.Tech Computer Science student with a strong
+                        foundation in software development and web technologies.
+                        Skilled in Python, Django, HTML, CSS, JavaScript,
+                        React, and database management. Passionate about
+                        building innovative web applications and continuously
+                        learning new technologies.
+                    </p>
+                </div>
+
+                <div class="main-section">
+                    <h2>Projects</h2>
+
+                    <div class="experience-item">
+                        <span class="job-title">
+                            Attendance & Payroll Management System
+                        </span>
+
+                        <span class="job-date">
+                            Academic Project
+                        </span>
+
+                        <ul>
+                            <li>Developed an attendance and payroll management system using Django.</li>
+                            <li>Implemented employee registration and payroll calculation features.</li>
+                            <li>Used HTML, CSS, Bootstrap, JavaScript, and SQLite.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <span class="job-title">
+                            Student Management System
+                        </span>
+
+                        <span class="job-date">
+                            Mini Project
+                        </span>
+
+                        <ul>
+                            <li>Created a CRUD-based student management application.</li>
+                            <li>Implemented add, edit, delete, and search functionality.</li>
+                            <li>Built using Python, Django, HTML, and CSS.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <span class="job-title">
+                            Personal Portfolio Website
+                        </span>
+
+                        <span class="job-date">
+                            Personal Project
+                        </span>
+
+                        <ul>
+                            <li>Designed and developed a responsive portfolio website.</li>
+                            <li>Showcased projects, skills, and educational details.</li>
+                            <li>Deployed using GitHub and Netlify.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="main-section">
+                    <h2>Achievements</h2>
+
+                    <ul class="achievement-list">
+                        <li>Completed multiple web development projects using Django.</li>
+                        <li>Actively learning React.js and REST API development.</li>
+                        <li>Participated in coding workshops and technical events.</li>
+                        <li>Built responsive websites using HTML, CSS, and Bootstrap.</li>
+                    </ul>
+                </div>
+
+            </main>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
